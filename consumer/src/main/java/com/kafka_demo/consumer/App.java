@@ -60,6 +60,7 @@ public class App implements CommandLineRunner {
                 }
             }
 
+            
         } catch (Exception e) {
             System.out.println("Error consuming: " + e);
 
