@@ -1,0 +1,18 @@
+
+# Node.js
+producer/node_modules/
+
+# Java / Maven
+consumer/target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
